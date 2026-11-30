@@ -1,17 +1,17 @@
 # Melody Craft
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/melody-craft/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/melody-craft/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/melody-craft/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/melody-craft/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/melody-craft/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/melody-craft/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/melody-craft/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/melody-craft/)
 
-> Turn a solo vocal or instrument recording into editable MIDI with pitch bends intact, completely offline.
+> Turn a solo take into editable MIDI with pitch bends intact.
 
-Free Community Edition offline audio to MIDI converter software that preserves vocal and bass pitch bends with level-matched A/B playback and piano-roll editing.
+Free Community Edition offline audio to MIDI converter software for Windows, macOS, and Linux — capture vocal and bass pitch bends, compare level-matched A/B, edit MIDI.
 
 Drop a solo voice, bass, or pitched instrument recording on Windows, macOS, or Linux and get an editable MIDI track locally. Compare original audio against synthesized MIDI at matched loudness, refine notes and pitch bends on the piano roll, and save offline.
 
 **Melody Craft Community Edition is free to download and use.** Full offline solo audio-to-MIDI transcription, pitch-bend curve extraction, level-matched Recording vs. MIDI A/B comparison, piano-roll editing, and .mcraft projects free forever.
 
-[Download Community Edition](https://hannes-software.com/melody-craft/download/) · [Product guide](https://hannes-software.com/melody-craft/) · [Help](https://hannes-software.com/melody-craft/help/) · [Report a bug](https://github.com/hannes-wan/melody-craft-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/melody-craft/download/) · [Watch demo](https://hannes-software.com/watch/melody-craft/) · [Product guide](https://hannes-software.com/melody-craft/) · [Help](https://hannes-software.com/melody-craft/help/) · [Report a bug](https://github.com/hannes-wan/melody-craft-official/issues/new?template=bug_report.yml)
 
 ## Download Melody Craft 0.1.3
 
@@ -28,6 +28,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Melody Craft exists
