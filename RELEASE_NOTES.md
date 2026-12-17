@@ -1,7 +1,8 @@
 **Melody Craft Community Edition is free to download and use.**
 
-Melody Craft 0.1.3 refines offline audio-to-MIDI polyphonic transcription with mix-core playback staging, draggable SplitPane ergonomics, and cleaner notation review.
+Stability and audio-analysis hardening for Melody Craft offline audio-to-MIDI conversion, piano roll editing, and DAW plugins.
 
-- Upgrades mix-core reference audio and synthesized MIDI playback synchronization for tighter side-by-side auditioning.
-- Refines resizable SplitPane piano-roll and score inspection layout proportions and export responsiveness.
-- Synchronizes native desktop installers and Store packaging on version 0.1.3.
+- Hardened offline audio to MIDI extraction for melody, vocal, and bass parts, pitch bend and velocity editing, and VST3/Audio Unit host lifecycles with NaN-safe bounds.
+- Switched project persistence and level-matched WAV and MIDI exports to bounded atomic regular-file IO with safer native dialogs across Windows, macOS, and Linux.
+
+For features and platform downloads, see the official [Melody Craft product page](https://hannes-software.com/melody-craft/).
