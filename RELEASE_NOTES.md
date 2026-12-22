@@ -1,8 +1,8 @@
 **Melody Craft Community Edition is free to download and use.**
 
-Stability and audio-analysis hardening for Melody Craft offline audio-to-MIDI conversion, piano roll editing, and DAW plugins.
+Melody Craft 0.1.9: Clean fresh-launch startup, full hosted stem context & ruler spacing.
 
-- Hardened offline audio to MIDI extraction for melody, vocal, and bass parts, pitch bend and velocity editing, and VST3/Audio Unit host lifecycles with NaN-safe bounds.
-- Switched project persistence and level-matched WAV and MIDI exports to bounded atomic regular-file IO with safer native dialogs across Windows, macOS, and Linux.
+- Eliminated the spurious startup instrument-fallback notice on a clean workspace and widened piano roll beat-ruler gutter spacing for vocal melody editing.
+- Wired full Session Craft host mix and sibling-stem bleed filtering into offline audio to MIDI transcription plus unified licensing across standalone and plugin hosts.
 
 For features and platform downloads, see the official [Melody Craft product page](https://hannes-software.com/melody-craft/).
