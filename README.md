@@ -13,13 +13,13 @@ Sing a melody or open a voice memo. Adjust the notes in the piano roll and liste
 
 [Download Community Edition](https://hannes-software.com/melody-craft/download/) · [Watch demo](https://hannes-software.com/watch/melody-craft/) · [Product guide](https://hannes-software.com/melody-craft/) · [Help](https://hannes-software.com/melody-craft/help/) · [Report a bug](https://github.com/hannes-wan/melody-craft-official/issues/new?template=bug_report.yml)
 
-## Download Melody Craft 0.1.10
+## Download Melody Craft 0.1.11
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [melody-craft-0.1.10-linux-x64.AppImage](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.10/melody-craft-0.1.10-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [melody-craft-0.1.10-macos-universal.dmg](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.10/melody-craft-0.1.10-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [melody-craft-0.1.10-windows-x64-setup.exe](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.10/melody-craft-0.1.10-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [melody-craft-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.11/melody-craft-0.1.11-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [melody-craft-0.1.11-macos-universal.dmg](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.11/melody-craft-0.1.11-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [melody-craft-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.11/melody-craft-0.1.11-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/melody-craft/download/).
 
@@ -50,11 +50,11 @@ Switch immediately between Recording and MIDI playback at matched perceived loud
 
 ### Refine on a dedicated piano roll
 
-Edit notes in Select or Draw mode with a configurable snap grid, tempo setting, velocity stem lane, split and merge tools, multi-note phrase nudging, and a live Take Summary inspector.
+Select or draw notes, set the grid and tempo, split or merge notes and move whole phrases. Adjust velocity below the roll. The toolbar shows the note count.
 
 ### Tune recognition and work offline
 
-Choose Auto, Cleaner, or Detailed cleaning modes with adjustable onset and sustain thresholds plus a Keep bends toggle, while keeping every recording and .melodycraft project strictly on your own machine.
+Choose Auto, Cleaner, or Detail cleaning modes with adjustable onset and sustain thresholds plus a Keep slides and vibrato toggle, while keeping every recording and .melodycraft project strictly on your own machine.
 
 ### Start with one voice or instrument
 
@@ -81,23 +81,23 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ## See the real desktop workflow
 
-### Bass from E1 to D2
+### Pitch bends on the bass piano roll
 
-![Bass from E1 to D2 — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-bass-roll-01-32d9c0ddab.webp)
+![Pitch bends on the bass piano roll — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-bass-roll-01-c3e3ae295e.webp)
 
-Follow the bends in this 11-note example and adjust velocity below the piano roll.
+Follow the white line inside each note to see where the pitch bends. The bars below show MIDI velocity.
 
-### Compare a take with its MIDI notes
+### Sax recording and MIDI in the mixer
 
-![Compare a take with its MIDI notes — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-vocal-take-01-65436ff934.webp)
+![Sax recording and MIDI in the mixer — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-vocal-take-01-2e436374ea.webp)
 
-Use the mixer to hear the recording or the synth while following the same phrase.
+Press S under Take or Synth to hear each version of the phrase on its own. Synth is soloed here.
 
-### Tune note detection
+### Note detection and slide settings
 
-![Tune note detection — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-settings-menu-01-06be19d7c2.webp)
+![Note detection and slide settings — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-settings-menu-01-0294d70cac.webp)
 
-Choose how to handle note attacks, sustained sounds, slides and vibrato in Settings.
+Cleaner is selected with onset at 50% and sustain at 30%. Keep slides and vibrato is on.
 
 ## Local-first by design
 
@@ -132,7 +132,7 @@ No. Melody Craft is built specifically for separately recorded pitched sources s
 <details>
 <summary><strong>How does Melody Craft handle vocal slides, vibrato, and bass bends?</strong></summary>
 
-When Keep slides and vibrato is enabled, Melody Craft writes expressive pitch motion as stepped MIDI pitch-bend curves overlaid right on each note. The inspector shows cent span values, and overlapping notes automatically center the channel bend.
+With Keep slides and vibrato on, Melody Craft draws pitch bends over the notes. Select a single bent note in a wide window to see its pitch change in cents on the toolbar. When notes overlap, the channel bend returns to center.
 
 </details>
 
