@@ -13,6 +13,14 @@ Sing a melody or open a voice memo. Adjust the notes in the piano roll and liste
 
 [Download Community Edition](https://hannes-software.com/melody-craft/download/) · [Watch demo](https://hannes-software.com/watch/melody-craft/) · [Product guide](https://hannes-software.com/melody-craft/) · [Help](https://hannes-software.com/melody-craft/help/) · [Report a bug](https://github.com/hannes-wan/melody-craft-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Turn your voice into MIDI
+
+[![Pitch bends on the bass piano roll](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-bass-roll-01-c3e3ae295e.webp)](https://hannes-software.com/watch/melody-craft/?utm_source=github&utm_medium=readme&utm_campaign=melody-craft-hero)
+
+[Watch the walkthrough](https://hannes-software.com/watch/melody-craft/?utm_source=github&utm_medium=readme&utm_campaign=melody-craft-hero) · [YouTube Short](https://youtube.com/shorts/oucByI4hYM0)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Melody Craft 0.1.11
 
 | Platform | Package | Use it when |
