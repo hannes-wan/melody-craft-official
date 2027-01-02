@@ -13,21 +13,13 @@ Sing a melody or open a voice memo. Adjust the notes in the piano roll and liste
 
 [Download Community Edition](https://hannes-software.com/melody-craft/download/) · [Watch demo](https://hannes-software.com/watch/melody-craft/) · [Product guide](https://hannes-software.com/melody-craft/) · [Help](https://hannes-software.com/melody-craft/help/) · [Report a bug](https://github.com/hannes-wan/melody-craft-official/issues/new?template=bug_report.yml)
 
-<!-- HANNES_STUDIO_HERO_START -->
-### Turn your voice into MIDI
-
-[![Pitch bends on the bass piano roll](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-bass-roll-01-c3e3ae295e.webp)](https://hannes-software.com/watch/melody-craft/?utm_source=github&utm_medium=readme&utm_campaign=melody-craft-hero)
-
-[Watch the walkthrough](https://hannes-software.com/watch/melody-craft/?utm_source=github&utm_medium=readme&utm_campaign=melody-craft-hero) · [YouTube Short](https://youtube.com/shorts/oucByI4hYM0)
-<!-- HANNES_STUDIO_HERO_END -->
-
-## Download Melody Craft 0.1.11
+## Download Melody Craft 0.1.12
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [melody-craft-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.11/melody-craft-0.1.11-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [melody-craft-0.1.11-macos-universal.dmg](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.11/melody-craft-0.1.11-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [melody-craft-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.11/melody-craft-0.1.11-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [melody-craft-0.1.12-linux-x64.AppImage](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.12/melody-craft-0.1.12-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [melody-craft-0.1.12-macos-universal.dmg](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.12/melody-craft-0.1.12-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [melody-craft-0.1.12-windows-x64-setup.exe](https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.12/melody-craft-0.1.12-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/melody-craft/download/).
 
@@ -91,7 +83,7 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Pitch bends on the bass piano roll
 
-![Pitch bends on the bass piano roll — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-bass-roll-01-c3e3ae295e.webp)
+![Pitch bends on the bass piano roll — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-bass-roll-01-fd1ec3ad80.webp)
 
 Follow the white line inside each note to see where the pitch bends. The bars below show MIDI velocity.
 
@@ -103,7 +95,7 @@ Press S under Take or Synth to hear each version of the phrase on its own. Synth
 
 ### Note detection and slide settings
 
-![Note detection and slide settings — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-settings-menu-01-0294d70cac.webp)
+![Note detection and slide settings — Melody Craft](https://images.hannes-software.com/assets/melody-craft/screenshots/melody-settings-menu-01-1fbaeff1e8.webp)
 
 Cleaner is selected with onset at 50% and sustain at 30%. Keep slides and vibrato is on.
 
@@ -116,7 +108,7 @@ Melody Craft is a desktop workflow. Your working files stay on the machine unles
 - [Compare Original Recording and MIDI With Level-Matched A/B](https://hannes-software.com/melody-craft/help/ab-compare-recording-and-midi/)
 - [Tune Cleaning Presets, Thresholds, and Export MIDI or WAV](https://hannes-software.com/melody-craft/help/cleaning-modes-and-export-workflow/)
 - [Audio to MIDI converter software for vocals and solo instruments](https://hannes-software.com/melody-craft/help/compare-audio-to-midi-converters/)
-- [Edit MIDI Notes, Velocity Stems, and Stepped Pitch Bends](https://hannes-software.com/melody-craft/help/edit-notes-velocity-and-pitch-bends/)
+- [Edit MIDI notes, velocity and pitch bends in the piano roll](https://hannes-software.com/melody-craft/help/edit-notes-velocity-and-pitch-bends/)
 - [Convert voice to MIDI from a sung or hummed melody](https://hannes-software.com/melody-craft/help/transcribe-solo-recording-to-midi/)
 
 ## Frequently asked questions
